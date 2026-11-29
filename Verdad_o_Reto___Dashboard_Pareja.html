@@ -1,0 +1,1379 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Verdad o Reto · Dashboard Pareja</title>
+<meta name="theme-color" content="#0e0107">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Verdad o Reto">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="application-name" content="Verdad o Reto">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<style>
+  :root {
+    --bg: #0e0107;
+    --panel: rgba(25, 4, 13, 0.72);
+    --panel-border: rgba(255, 90, 120, 0.22);
+    --red: #e11d48;
+    --red2: #ff5a78;
+    --deep: #7a0f24;
+    --ink: #fff1f3;
+    --mut: #f4a9b8;
+    --sidebar-w: 310px;
+  }
+
+  * {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html, body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    overflow-x: hidden;
+  }
+
+  .serif {
+    font-family: Georgia, "Times New Roman", serif;
+  }
+
+  /* Fondo animado */
+  .orb {
+    position: fixed;
+    border-radius: 50%;
+    filter: blur(80px);
+    opacity: 0.5;
+    pointer-events: none;
+    z-index: 0;
+    animation: drift 14s ease-in-out infinite alternate;
+  }
+  .o1 { width: 380px; height: 380px; background: #c0143c; top: -100px; left: -100px; }
+  .o2 { width: 340px; height: 340px; background: #8a0a2a; bottom: -80px; right: -90px; animation-delay: -6s; }
+  @keyframes drift {
+    to { transform: translate(50px, 70px) scale(1.22); }
+  }
+
+  #hearts {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+  }
+  #hearts i {
+    position: absolute;
+    bottom: -40px;
+    color: var(--red2);
+    opacity: 0.24;
+    font-style: normal;
+    animation: up linear forwards;
+  }
+  @keyframes up {
+    to { transform: translateY(-110vh) rotate(40deg); opacity: 0; }
+  }
+
+  /* Layout Dashboard Responsive */
+  .dashboard {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: var(--sidebar-w) 1fr;
+    min-height: 100vh;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  /* Barra Lateral (Sidebar) */
+  .sidebar {
+    background: var(--panel);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border-right: 1px solid var(--panel-border);
+    padding: 24px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow-y: auto;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  .brand-title {
+    margin: 0;
+    font-size: 1.45rem;
+    font-weight: 400;
+    font-style: italic;
+    line-height: 1.1;
+  }
+  .brand-title b {
+    display: block;
+    font-style: normal;
+    font-weight: 800;
+    font-size: 1.55rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    background: linear-gradient(90deg, #ff8da1, #e11d48, #ff8da1);
+    background-size: 200%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: shine 3s linear infinite;
+  }
+  @keyframes shine {
+    to { background-position: 200%; }
+  }
+
+  .section-label {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--mut);
+    margin: 0 0 8px 0;
+    font-weight: 700;
+  }
+
+  /* Tarjetas de Jugadores en Sidebar */
+  .scoreboard {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .player-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 18px;
+    padding: 12px 14px;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+  }
+  .player-card.active {
+    background: rgba(225, 29, 72, 0.24);
+    border-color: var(--red2);
+    box-shadow: 0 0 22px rgba(255, 90, 120, 0.3);
+  }
+  .player-top {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .avatar {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--red), var(--deep));
+    display: grid;
+    place-items: center;
+    font-weight: 800;
+    font-size: 0.95rem;
+    flex-shrink: 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  }
+  .player-info {
+    flex: 1;
+    min-width: 0;
+  }
+  .player-name {
+    font-weight: 700;
+    font-size: 0.98rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .player-status {
+    font-size: 0.75rem;
+    color: var(--mut);
+  }
+  .player-card.active .player-status {
+    color: #fff;
+    font-weight: 600;
+  }
+  .player-score {
+    font-size: 1.4rem;
+    font-weight: 900;
+    color: var(--red2);
+    font-variant-numeric: tabular-nums;
+  }
+  .progress-track {
+    margin-top: 8px;
+    height: 5px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 99px;
+    overflow: hidden;
+  }
+  .progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, var(--red), var(--red2));
+    border-radius: 99px;
+    transition: width 0.4s cubic-bezier(0.2, 1.2, 0.4, 1);
+  }
+
+  /* KPIs Grid */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+  .kpi-box {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 14px;
+    padding: 10px 12px;
+  }
+  .kpi-box.full {
+    grid-column: span 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .kpi-val {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: var(--ink);
+    font-variant-numeric: tabular-nums;
+  }
+  .kpi-lbl {
+    font-size: 0.74rem;
+    color: var(--mut);
+  }
+  .badge-special {
+    font-size: 0.72rem;
+    padding: 3px 9px;
+    border-radius: 99px;
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--mut);
+    font-weight: 700;
+  }
+  .badge-special.unlocked {
+    background: var(--red);
+    color: #fff;
+    box-shadow: 0 0 12px var(--red);
+  }
+
+  /* Modos en Sidebar */
+  .modes-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .mode-pill {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 9px 12px;
+    border-radius: 12px;
+    font-size: 0.85rem;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: var(--mut);
+  }
+  .mode-pill.active {
+    background: rgba(225, 29, 72, 0.2);
+    border-color: var(--red2);
+    color: #fff;
+    font-weight: 600;
+  }
+  .mode-pill small {
+    font-size: 0.7rem;
+    opacity: 0.75;
+  }
+
+  /* Botones */
+  button {
+    font: inherit;
+    cursor: pointer;
+    border: 0;
+    color: #fff;
+    border-radius: 18px;
+    padding: 15px 18px;
+    font-weight: 700;
+    font-size: 1rem;
+    background: linear-gradient(135deg, var(--red), var(--deep));
+    box-shadow: 0 10px 26px rgba(225, 29, 72, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+    transition: transform 0.15s, box-shadow 0.2s, opacity 0.2s;
+  }
+  button:hover:not(:disabled) {
+    box-shadow: 0 12px 30px rgba(255, 90, 120, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  }
+  button:active:not(:disabled) {
+    transform: scale(0.96);
+  }
+  button.ghost {
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: none;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(8px);
+  }
+  button.ghost:hover:not(:disabled) {
+    background: rgba(255, 255, 255, 0.14);
+  }
+  button:disabled {
+    opacity: 0.42;
+    cursor: not-allowed;
+    box-shadow: none;
+  }
+
+  .btn-icon {
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 1.1rem;
+    flex-shrink: 0;
+  }
+
+  .sidebar-footer {
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding-top: 12px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  /* Área Principal (Main Stage) */
+  .main-stage {
+    padding: 28px 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    justify-content: space-between;
+    min-height: 100vh;
+  }
+
+  .stage-center {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 640px;
+    margin: 0 auto;
+  }
+
+  .screen {
+    display: none;
+    flex-direction: column;
+    gap: 18px;
+    width: 100%;
+    animation: pop 0.5s cubic-bezier(0.2, 1.3, 0.4, 1);
+  }
+  .screen.on {
+    display: flex;
+  }
+  @keyframes pop {
+    from { opacity: 0; transform: translateY(20px) scale(0.97); }
+  }
+
+  /* Panel Glassmorphism de Inicio */
+  .glass-box {
+    background: var(--panel);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid var(--panel-border);
+    border-radius: 28px;
+    padding: 32px 26px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .hero-title {
+    font-size: 2.5rem;
+    text-align: center;
+    margin: 0;
+    line-height: 1.05;
+    font-weight: 400;
+    font-style: italic;
+  }
+  .hero-title b {
+    display: block;
+    font-style: normal;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-size: 2.8rem;
+    background: linear-gradient(90deg, #ff8da1, #e11d48, #ff8da1);
+    background-size: 200%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: shine 3s linear infinite;
+  }
+
+  .sub {
+    text-align: center;
+    color: var(--mut);
+    margin: 0;
+    font-size: 1rem;
+  }
+
+  .inputs-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  input {
+    font: inherit;
+    width: 100%;
+    padding: 16px;
+    border-radius: 16px;
+    border: 1.5px solid rgba(255, 255, 255, 0.18);
+    background: rgba(255, 255, 255, 0.07);
+    color: var(--ink);
+    outline: 0;
+    transition: 0.2s;
+  }
+  input:focus {
+    border-color: var(--red2);
+    box-shadow: 0 0 0 4px rgba(255, 90, 120, 0.2);
+  }
+
+  .modes-welcome {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+  .mode-btn {
+    padding: 12px 10px;
+    font-size: 0.88rem;
+    border-radius: 16px;
+    text-align: center;
+  }
+  .mode-btn small {
+    display: block;
+    font-weight: 400;
+    opacity: 0.8;
+    font-size: 0.74rem;
+    margin-top: 2px;
+  }
+
+  /* Zona de Juego Activa */
+  .turn-header {
+    text-align: center;
+    background: var(--panel);
+    backdrop-filter: blur(14px);
+    border: 1px solid var(--panel-border);
+    border-radius: 24px;
+    padding: 18px 20px;
+  }
+  .rnd-badge {
+    display: inline-block;
+    font-size: 0.72rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--mut);
+    margin-bottom: 6px;
+  }
+  .turn-title {
+    font-size: 1.85rem;
+    margin: 0;
+  }
+  .turn-title em {
+    color: var(--red2);
+    font-style: italic;
+  }
+
+  .choice-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+  .choice-btn {
+    padding: 22px 16px;
+    font-size: 1.2rem;
+    border-radius: 22px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+  }
+  .choice-btn span {
+    font-size: 0.8rem;
+    font-weight: 400;
+    opacity: 0.85;
+  }
+
+  /* Abanico de Cartas */
+  #deck {
+    display: none;
+    flex-direction: column;
+    gap: 16px;
+    align-items: center;
+    padding: 16px 0;
+  }
+  #deck.on {
+    display: flex;
+  }
+  .fan {
+    display: flex;
+    justify-content: center;
+    height: 165px;
+    width: 100%;
+    padding-top: 12px;
+  }
+  .mini {
+    width: 18%;
+    max-width: 100px;
+    height: 150px;
+    margin: 0 -5px;
+    border-radius: 16px;
+    border: 2px solid var(--red2);
+    cursor: pointer;
+    background: radial-gradient(circle at 50% 50%, rgba(255, 90, 120, 0.25) 0 18%, transparent 19%),
+                repeating-linear-gradient(45deg, var(--deep), var(--deep) 8px, #98152f 8px, #98152f 16px);
+    display: grid;
+    place-items: center;
+    font-size: 1.8rem;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.55);
+    transform: rotate(var(--r)) translateY(var(--y));
+    animation: deal 0.6s cubic-bezier(0.2, 1.4, 0.4, 1) backwards;
+    transition: transform 0.3s, opacity 0.4s;
+  }
+  .mini:hover {
+    transform: rotate(var(--r)) translateY(calc(var(--y) - 16px));
+  }
+  .mini.gone {
+    opacity: 0;
+    transform: translateY(80px) rotate(0);
+  }
+  .mini.pick {
+    transform: translateY(-32px) scale(1.25) rotate(0);
+    z-index: 3;
+  }
+  @keyframes deal {
+    from { transform: translateY(-200px) rotate(-90deg); opacity: 0; }
+  }
+
+  /* Carta Central 3D */
+  .card {
+    perspective: 1100px;
+    height: 310px;
+    width: 100%;
+    display: none;
+  }
+  .card.on {
+    display: block;
+  }
+  .inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s cubic-bezier(0.3, 1.3, 0.5, 1);
+    transform-style: preserve-3d;
+    transform: rotateY(180deg);
+  }
+  .card.start .inner {
+    transform: none;
+  }
+  .face {
+    position: absolute;
+    inset: 0;
+    border-radius: 28px;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 26px;
+    text-align: center;
+  }
+  .front {
+    background: repeating-linear-gradient(45deg, var(--deep), var(--deep) 12px, #98152f 12px, #98152f 24px);
+    border: 3px solid var(--red2);
+    font-size: 4.2rem;
+  }
+  .back {
+    transform: rotateY(180deg);
+    background: linear-gradient(160deg, #fff7f8, #ffc9d3);
+    color: #4a0612;
+    gap: 14px;
+    box-shadow: 0 0 50px rgba(255, 90, 120, 0.55);
+  }
+  .back.key {
+    background: linear-gradient(160deg, #2a0510, #5c0a1e);
+    color: var(--ink);
+    border: 2px solid var(--red2);
+    animation: glow 2s infinite;
+  }
+  @keyframes glow {
+    50% { box-shadow: 0 0 60px #ff5a78; }
+  }
+
+  #txt {
+    font-size: 1.25rem;
+    line-height: 1.4;
+    font-weight: 600;
+  }
+  .tag {
+    font-size: 0.74rem;
+    letter-spacing: 3px;
+    background: var(--red);
+    color: #fff;
+    padding: 6px 16px;
+    border-radius: 99px;
+    font-weight: 800;
+  }
+  #clock {
+    font-size: 3.1rem;
+    font-weight: 900;
+    font-variant-numeric: tabular-nums;
+    color: var(--red);
+  }
+  .key #clock {
+    color: var(--red2);
+  }
+  #clock.low {
+    animation: beat 0.5s infinite;
+  }
+  #after {
+    font-size: 0.95rem;
+    color: var(--red2);
+    font-weight: 600;
+  }
+  @keyframes beat {
+    50% { transform: scale(1.12); }
+  }
+
+  .action-row {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+  }
+  .action-row > * {
+    flex: 1;
+  }
+
+  /* Historial Reciente */
+  .history-panel {
+    background: var(--panel);
+    backdrop-filter: blur(14px);
+    border: 1px solid var(--panel-border);
+    border-radius: 22px;
+    padding: 16px 20px;
+    width: 100%;
+    max-width: 820px;
+    margin: 0 auto;
+  }
+  .history-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+  .history-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-height: 150px;
+    overflow-y: auto;
+  }
+  .history-empty {
+    font-size: 0.85rem;
+    color: var(--mut);
+    opacity: 0.7;
+    text-align: center;
+    padding: 8px 0;
+  }
+  .hist-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    padding: 8px 12px;
+    font-size: 0.85rem;
+    animation: pop 0.3s ease;
+  }
+  .hist-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+  }
+  .hist-badge {
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 3px 8px;
+    border-radius: 8px;
+    background: rgba(225, 29, 72, 0.25);
+    color: var(--red2);
+    flex-shrink: 0;
+  }
+  .hist-text {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: var(--ink);
+  }
+  .hist-res {
+    font-size: 0.78rem;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+  .hist-res.ok { color: #4ade80; }
+  .hist-res.no { color: var(--mut); }
+
+  .shake {
+    animation: shake 0.5s;
+  }
+  @keyframes shake {
+    20% { transform: translateX(-10px); }
+    40% { transform: translateX(10px); }
+    60% { transform: translateX(-6px); }
+    80% { transform: translateX(6px); }
+  }
+
+  /* Adaptación Responsive Tablet y Móvil (< 900px) */
+  @media (max-width: 900px) {
+    .dashboard {
+      grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+      position: relative;
+      height: auto;
+      border-right: none;
+      border-bottom: 1px solid var(--panel-border);
+      padding: 14px 16px;
+      gap: 12px;
+    }
+
+    .brand {
+      padding-bottom: 8px;
+    }
+    .brand-title {
+      font-size: 1.2rem;
+    }
+    .brand-title b {
+      display: inline;
+      font-size: 1.25rem;
+      margin-left: 6px;
+    }
+
+    /* En móvil el marcador se pone en fila horizontal */
+    .scoreboard {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .player-card {
+      padding: 10px;
+    }
+    .avatar {
+      width: 28px;
+      height: 28px;
+      font-size: 0.8rem;
+    }
+    .player-score {
+      font-size: 1.15rem;
+    }
+
+    /* KPIs compactos en fila en móvil */
+    .kpi-grid {
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+    }
+    .kpi-box {
+      padding: 7px 8px;
+      text-align: center;
+    }
+    .kpi-box.full {
+      grid-column: span 4;
+      padding: 6px 10px;
+    }
+    .kpi-val {
+      font-size: 1rem;
+    }
+    .kpi-lbl {
+      font-size: 0.65rem;
+    }
+
+    .sidebar-modes,
+    .section-label.hide-mobile {
+      display: none;
+    }
+
+    .sidebar-footer {
+      flex-direction: row;
+      padding-top: 8px;
+    }
+    .sidebar-footer button {
+      flex: 1;
+      padding: 10px;
+      font-size: 0.85rem;
+    }
+
+    .main-stage {
+      padding: 18px 16px 28px;
+      min-height: auto;
+      gap: 18px;
+    }
+
+    .glass-box {
+      padding: 22px 18px;
+    }
+    .hero-title {
+      font-size: 2rem;
+    }
+    .hero-title b {
+      font-size: 2.2rem;
+    }
+    .inputs-grid,
+    .modes-welcome {
+      grid-template-columns: 1fr;
+    }
+
+    .turn-title {
+      font-size: 1.45rem;
+    }
+    .card {
+      height: 285px;
+    }
+    #txt {
+      font-size: 1.1rem;
+    }
+    .action-row {
+      flex-wrap: wrap;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="orb o1"></div>
+<div class="orb o2"></div>
+<div id="hearts"></div>
+
+<div class="dashboard">
+  <!-- BARRA LATERAL / PANEL DE CONTROL -->
+  <aside class="sidebar">
+    <div class="brand">
+      <h1 class="brand-title serif">Verdad<b>o Reto</b></h1>
+      <button id="tm" class="ghost btn-icon" aria-label="Sonido" title="Activar/Desactivar sonido">🔊</button>
+    </div>
+
+    <!-- Marcador en Vivo -->
+    <div>
+      <p class="section-label hide-mobile">Marcador en Vivo</p>
+      <div class="scoreboard">
+        <div class="player-card" id="pc0">
+          <div class="player-top">
+            <div class="avatar" id="av0">1</div>
+            <div class="player-info">
+              <div class="player-name" id="pn0">Jugador 1</div>
+              <div class="player-status" id="ps0">En espera</div>
+            </div>
+            <div class="player-score" id="sc0">0</div>
+          </div>
+          <div class="progress-track"><div class="progress-fill" id="bar0"></div></div>
+        </div>
+
+        <div class="player-card" id="pc1">
+          <div class="player-top">
+            <div class="avatar" id="av1">2</div>
+            <div class="player-info">
+              <div class="player-name" id="pn1">Jugador 2</div>
+              <div class="player-status" id="ps1">En espera</div>
+            </div>
+            <div class="player-score" id="sc1">0</div>
+          </div>
+          <div class="progress-track"><div class="progress-fill" id="bar1"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Métricas de Sesión (KPIs) -->
+    <div>
+      <p class="section-label hide-mobile">Métricas de la Sesión</p>
+      <div class="kpi-grid">
+        <div class="kpi-box">
+          <div class="kpi-val" id="kpi-rnd">1</div>
+          <div class="kpi-lbl">Ronda</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-val" id="kpi-turns">0</div>
+          <div class="kpi-lbl">Turnos</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-val" id="kpi-v">0</div>
+          <div class="kpi-lbl">Verdades</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-val" id="kpi-r">0</div>
+          <div class="kpi-lbl">Retos</div>
+        </div>
+        <div class="kpi-box full">
+          <span class="kpi-lbl">🔥 Reto de Confianza</span>
+          <span class="badge-special" id="kpi-key">Al 2do reto</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Selector de Modo (Escritorio) -->
+    <div class="sidebar-modes">
+      <p class="section-label">Modo de Juego</p>
+      <div class="modes-list">
+        <div class="mode-pill active"><span>❤️ Con mi pareja</span><small>Activo</small></div>
+        <div class="mode-pill"><span>👫 Con amigos</span><small>Próximamente</small></div>
+        <div class="mode-pill"><span>👨‍👩‍👧 Con familiares</span><small>Próximamente</small></div>
+      </div>
+    </div>
+
+    <!-- Controles de Partida -->
+    <div class="sidebar-footer" id="sb-controls" hidden>
+      <button class="ghost" id="end">🔄 Cambiar jugadores / Reiniciar</button>
+    </div>
+  </aside>
+
+  <!-- ÁREA PRINCIPAL DE JUEGO -->
+  <main class="main-stage">
+    <div class="stage-center">
+
+      <!-- PANTALLA 1: CONFIGURACIÓN / BIENVENIDA -->
+      <section class="screen on" id="s-setup">
+        <div class="glass-box">
+          <h2 class="hero-title serif">Verdad<b>o Reto</b></h2>
+          <p class="sub">¿Con quién te animas a jugar hoy?</p>
+
+          <div class="modes-welcome">
+            <button type="button" class="mode-btn" id="m-pareja">❤️ Pareja<small>El verdadero reto</small></button>
+            <button type="button" class="mode-btn ghost" disabled>👫 Amigos<small>Próximamente</small></button>
+            <button type="button" class="mode-btn ghost" disabled>👨‍👩‍👧 Familia<small>Próximamente</small></button>
+          </div>
+
+          <p class="sub" style="margin-top:6px">Escriban sus nombres para comenzar</p>
+          <div class="inputs-grid">
+            <input id="n1" placeholder="Nombre Jugador 1" maxlength="14" autocomplete="off">
+            <input id="n2" placeholder="Nombre Jugador 2" maxlength="14" autocomplete="off">
+          </div>
+
+          <button id="go">Empezar a jugar 🔥</button>
+        </div>
+      </section>
+
+      <!-- PANTALLA 2: TABLERO ACTIVO -->
+      <section class="screen" id="s-game">
+        <div class="turn-header">
+          <div class="rnd-badge" id="rnd">Ronda 1</div>
+          <h2 class="turn-title serif" id="turn">Es el turno de <em>...</em></h2>
+        </div>
+
+        <!-- Selección Verdad o Reto -->
+        <div class="choice-row" id="pick">
+          <button class="choice-btn" id="bv">
+            💬 Verdad
+            <span>Sinceridad al descubierto</span>
+          </button>
+          <button class="choice-btn" id="br">
+            🔥 Reto
+            <span>Atrévete a cumplirlo</span>
+          </button>
+        </div>
+
+        <!-- Mazo en Abanico -->
+        <div id="deck">
+          <p class="sub serif" style="font-size:1.15rem">Elige una carta del mazo…</p>
+          <div class="fan" id="fan"></div>
+        </div>
+
+        <!-- Carta Revelada 3D -->
+        <div class="card" id="card">
+          <div class="inner">
+            <div class="face front">❤️</div>
+            <div class="face back" id="bk">
+              <span class="tag" id="tag"></span>
+              <div id="txt"></div>
+              <div id="clock" hidden></div>
+              <div id="after"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Botonera de Acción -->
+        <div class="action-row" id="act" hidden>
+          <button class="ghost" id="timer" hidden></button>
+          <button id="done">✅ Cumplido (+1)</button>
+          <button class="ghost" id="skip">Pasar</button>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- HISTORIAL RECIENTE DE LA PARTIDA -->
+    <section class="history-panel">
+      <div class="history-header">
+        <p class="section-label" style="margin:0">Historial de la Partida</p>
+        <span class="kpi-lbl" id="hist-count">0 jugadas</span>
+      </div>
+      <div class="history-list" id="hist-list">
+        <div class="history-empty">Aún no se han jugado cartas en esta sesión. ¡Empiecen la partida!</div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script>
+const V = [
+  "Si tu familia y tus amigos tuvieran que adivinar qué somos, ¿qué crees que dirían? ¿Y qué te gustaría que dijeran?",
+  "¿Recuerdas alguna vez en que contaste algo a medias para evitar una discusión? ¿Cómo lo ves hoy?",
+  "¿Qué fue lo primero que pensaste de mí cuando me conociste?",
+  "Si pudieras volver a un momento nuestro, ¿a cuál irías?",
+  "¿Hay algo que a veces piensas pero te cuesta decirme en voz alta?",
+  "¿Qué detalle mío te hace sonreír sin que yo lo note?",
+  "Cuando estamos lejos, ¿qué es lo que más extrañas?",
+  "¿Qué cosa pequeña te gustaría que hiciéramos más seguido?",
+  "¿Qué situación te genera un poquito de inseguridad, aunque no lo digas?",
+  "Si mañana nos fuéramos de viaje sin plan, ¿qué esperarías de nosotros?",
+  "¿Qué es lo que más admiras de cómo soy con los demás?",
+  "¿Cuándo te sentiste más cuidado o cuidada por mí?"
+];
+
+const R = [
+  {t:"Tómate 30 segundos y dibuja a tu pareja en versión caricatura. Sin borrar, sin perfección.", s:30},
+  {t:"Mírense a los ojos en silencio durante 30 segundos. Gana quien aguante sin sonreír.", s:30},
+  {t:"Dile tres cosas que admiras de tu pareja, sin repetir palabras.", s:20},
+  {t:"Haz una imitación cariñosa de tu pareja durante 30 segundos.", s:30},
+  {t:"Regálale un abrazo largo de 20 segundos, sin hablar.", s:20},
+  {t:"Escribe una frase para tu pareja y léela con voz de locutor.", s:45},
+  {t:"Pongan una canción y bailen juntos, aunque sea 30 segundos.", s:30},
+  {t:"Dale un masaje de hombros de un minuto.", s:60},
+  {t:"Cuéntale algo que nunca le dijiste sobre el día que se conocieron.", s:0},
+  {t:"Envíale a alguien de tu familia un mensaje bonito sobre tu pareja.", s:0}
+];
+
+const KEY = {
+  t:"Reto de confianza: déjense los teléfonos desbloqueados por 3 minutos. Miren con calma lo que quieran y, cuando termine el tiempo, pregunten con cariño el porqué de lo que vieron.",
+  s:180,
+  key:1,
+  after:"Se acabó el tiempo. Ahora cada uno puede preguntar: ¿me explicas esto?"
+};
+
+const $ = id => document.getElementById(id);
+
+let names = ["Jugador 1", "Jugador 2"],
+    score = [0, 0],
+    turn = 0,
+    turns = 0,
+    retos = 0,
+    verdadesCount = 0,
+    retosDoneCount = 0,
+    cur = null,
+    kind = "v",
+    tick = null,
+    snd = true,
+    used = {v: [], r: []},
+    historyLog = [],
+    ac;
+
+// Síntesis de Audio Web Audio API
+function beep(f, d = .12, type = "sine", v = .15, when = 0) {
+  if (!snd) return;
+  try {
+    ac = ac || new (window.AudioContext || window.webkitAudioContext)();
+    const o = ac.createOscillator(), g = ac.createGain(), t = ac.currentTime + when;
+    o.type = type;
+    o.frequency.value = f;
+    g.gain.setValueAtTime(v, t);
+    g.gain.exponentialRampToValueAtTime(.001, t + d);
+    o.connect(g).connect(ac.destination);
+    o.start(t);
+    o.stop(t + d);
+  } catch (e) {}
+}
+
+const sfx = {
+  click: () => beep(520, .08, "triangle"),
+  deal: () => [0, 1, 2, 3, 4].forEach(i => beep(400 + i * 60, .07, "triangle", .07, i * .07)),
+  flip: () => { beep(300, .1, "sawtooth", .08); beep(600, .15, "triangle", .12, .08); },
+  win: () => [523, 659, 784, 1047].forEach((f, i) => beep(f, .18, "triangle", .15, i * .09)),
+  skip: () => { beep(300, .15, "square", .07); beep(200, .2, "square", .07, .12); },
+  tick: () => beep(880, .05, "square", .06),
+  alarm: () => [0, .25, .5, .75].forEach(w => beep(1000, .2, "square", .15, w)),
+  key: () => [196, 247, 294, 392].forEach((f, i) => beep(f, .4, "sawtooth", .09, i * .12))
+};
+
+function show(id) {
+  document.querySelectorAll(".screen").forEach(s => s.classList.toggle("on", s.id === id));
+}
+
+// Partículas de corazones flotantes
+function heart() {
+  const h = document.createElement("i");
+  h.textContent = ["❤", "♥", "💕"][Math.random() * 3 | 0];
+  h.style.left = Math.random() * 100 + "%";
+  h.style.fontSize = 14 + Math.random() * 28 + "px";
+  const d = 6 + Math.random() * 6;
+  h.style.animationDuration = d + "s";
+  $("hearts").appendChild(h);
+  setTimeout(() => h.remove(), d * 1000);
+}
+setInterval(heart, 750);
+const burst = () => { for (let i = 0; i < 14; i++) setTimeout(heart, i * 40); };
+
+$("tm").onclick = () => {
+  snd = !snd;
+  $("tm").textContent = snd ? "🔊" : "🔇";
+  sfx.click();
+};
+
+$("m-pareja").onclick = () => {
+  sfx.click();
+  $("n1").focus();
+};
+
+// Iniciar partida
+$("go").onclick = () => {
+  const a = $("n1").value.trim(), b = $("n2").value.trim();
+  if (!a || !b) {
+    sfx.skip();
+    $("s-setup").classList.add("shake");
+    setTimeout(() => $("s-setup").classList.remove("shake"), 500);
+    return;
+  }
+  names = [a, b];
+  score = [0, 0];
+  turn = 0;
+  turns = 0;
+  retos = 0;
+  verdadesCount = 0;
+  retosDoneCount = 0;
+  used = {v: [], r: []};
+  historyLog = [];
+  renderHistory();
+  $("sb-controls").hidden = false;
+  sfx.win();
+  burst();
+  show("s-game");
+  next();
+};
+
+// Actualizar HUD y Sidebar KPIs
+function hud() {
+  const isPlaying = $("s-game").classList.contains("on");
+  const maxScore = Math.max(score[0], score[1], 5);
+
+  [0, 1].forEach(i => {
+    const isAct = isPlaying && turn === i;
+    $("pc" + i).className = "player-card" + (isAct ? " active" : "");
+    $("av" + i).textContent = names[i][0].toUpperCase();
+    $("pn" + i).textContent = names[i];
+    $("ps" + i).textContent = !isPlaying ? "Listo para jugar" : (isAct ? "🔥 Su turno" : "Esperando turno");
+    $("sc" + i).textContent = score[i];
+    $("bar" + i).style.width = Math.min(100, (score[i] / maxScore) * 100) + "%";
+  });
+
+  const roundNum = Math.floor(turns / 2) + 1;
+  $("rnd").textContent = "Ronda " + roundNum;
+  $("turn").innerHTML = "Es el turno de <em>" + names[turn] + "</em>";
+
+  // KPIs
+  $("kpi-rnd").textContent = roundNum;
+  $("kpi-turns").textContent = turns;
+  $("kpi-v").textContent = verdadesCount;
+  $("kpi-r").textContent = retosDoneCount;
+
+  const keyBadge = $("kpi-key");
+  if (retos >= 2) {
+    keyBadge.textContent = "Desbloqueado ✓";
+    keyBadge.classList.add("unlocked");
+  } else {
+    keyBadge.textContent = retos === 1 ? "Falta 1 reto" : "Al 2do reto";
+    keyBadge.classList.remove("unlocked");
+  }
+}
+
+function next() {
+  clearInterval(tick);
+  $("card").className = "card";
+  $("deck").className = "";
+  $("act").hidden = true;
+  $("pick").hidden = false;
+  $("clock").hidden = true;
+  $("after").textContent = "";
+  $("bk").classList.remove("key");
+  hud();
+}
+
+function draw(k) {
+  const list = k === "v" ? V : R;
+  let pool = list.map((_, i) => i).filter(i => !used[k].includes(i));
+  if (!pool.length) {
+    used[k] = [];
+    pool = list.map((_, i) => i);
+  }
+  const i = pool[Math.random() * pool.length | 0];
+  used[k].push(i);
+  return list[i];
+}
+
+function openDeck(k) {
+  kind = k;
+  sfx.deal();
+  $("pick").hidden = true;
+  $("deck").className = "on";
+  const f = $("fan");
+  f.innerHTML = "";
+  for (let i = 0; i < 5; i++) {
+    const m = document.createElement("div");
+    m.className = "mini";
+    m.textContent = k === "v" ? "💬" : "🔥";
+    m.style.cssText += "--r:" + ((i - 2) * 9) + "deg;--y:" + (Math.abs(i - 2) * 8) + "px;animation-delay:" + i * .09 + "s";
+    m.onclick = () => choose(m);
+    f.appendChild(m);
+  }
+}
+
+function choose(m) {
+  const ms = [...$("fan").children];
+  if (ms.some(x => x.classList.contains("pick"))) return;
+  m.classList.add("pick");
+  ms.forEach(x => x !== m && x.classList.add("gone"));
+  sfx.flip();
+
+  if (kind === "r") retos++;
+  if (kind === "r" && retos === 2) cur = KEY;
+  else cur = kind === "v" ? {t: draw("v"), s: 0} : draw("r");
+
+  hud();
+
+  setTimeout(() => {
+    $("deck").className = "";
+    $("tag").textContent = cur.key ? "RETO DE CONFIANZA" : kind === "v" ? "VERDAD" : "RETO";
+    $("txt").textContent = cur.t;
+    $("bk").classList.toggle("key", !!cur.key);
+    $("clock").hidden = true;
+    $("clock").classList.remove("low");
+    $("timer").hidden = !cur.s;
+    $("timer").disabled = false;
+    $("timer").textContent = "⏱ Empezar " + fmt(cur.s);
+    $("card").className = "card on start";
+    void $("card").offsetWidth;
+    setTimeout(() => {
+      $("card").classList.remove("start");
+      $("act").hidden = false;
+      if (cur.key) sfx.key();
+    }, 60);
+  }, 550);
+}
+
+const fmt = s => Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
+
+$("bv").onclick = () => openDeck("v");
+$("br").onclick = () => openDeck("r");
+
+$("timer").onclick = () => {
+  let t = cur.s;
+  $("timer").disabled = true;
+  $("clock").hidden = false;
+  $("clock").textContent = fmt(t);
+  sfx.click();
+  tick = setInterval(() => {
+    t--;
+    $("clock").textContent = fmt(Math.max(t, 0));
+    if (t <= 10 && t > 0) {
+      $("clock").classList.add("low");
+      sfx.tick();
+    }
+    if (t <= 0) {
+      clearInterval(tick);
+      sfx.alarm();
+      $("clock").classList.remove("low");
+      if (cur.after) $("after").textContent = cur.after;
+      navigator.vibrate && navigator.vibrate([300, 100, 300]);
+    }
+  }, 1000);
+};
+
+function addHistory(completed) {
+  const cat = cur.key ? "CONFIANZA" : (kind === "v" ? "VERDAD" : "RETO");
+  historyLog.unshift({
+    player: names[turn],
+    cat,
+    text: cur.t,
+    completed
+  });
+  if (historyLog.length > 15) historyLog.pop();
+  renderHistory();
+}
+
+function renderHistory() {
+  $("hist-count").textContent = turns + (turns === 1 ? " jugada" : " jugadas");
+  const list = $("hist-list");
+  if (!historyLog.length) {
+    list.innerHTML = '<div class="history-empty">Aún no se han jugado cartas en esta sesión. ¡Empiecen la partida!</div>';
+    return;
+  }
+  list.innerHTML = historyLog.map(item => `
+    <div class="hist-item">
+      <div class="hist-left">
+        <span class="hist-badge">${item.cat}</span>
+        <strong>${item.player}:</strong>
+        <span class="hist-text">${item.text}</span>
+      </div>
+      <span class="hist-res ${item.completed ? 'ok' : 'no'}">
+        ${item.completed ? '✅ Cumplido' : '⏭ Pasó'}
+      </span>
+    </div>
+  `).join("");
+}
+
+$("done").onclick = () => {
+  score[turn]++;
+  if (kind === "v") verdadesCount++;
+  else retosDoneCount++;
+  turns++;
+  addHistory(true);
+  sfx.win();
+  burst();
+  turn = 1 - turn;
+  next();
+};
+
+$("skip").onclick = () => {
+  turns++;
+  addHistory(false);
+  sfx.skip();
+  turn = 1 - turn;
+  next();
+};
+
+$("end").onclick = () => {
+  clearInterval(tick);
+  sfx.click();
+  $("sb-controls").hidden = true;
+  show("s-setup");
+  hud();
+};
+
+// Inicializar vista previa en sidebar
+hud();
+</script>
+</body>
+</html>
